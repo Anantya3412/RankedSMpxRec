@@ -1,0 +1,58 @@
+animation:
+  duration-seconds: 10
+  fast-interval-ticks: 2
+  tick-sound: UI_BUTTON_CLICK
+  finish-sound: UI_TOAST_CHALLENGE_COMPLETE
+
+ranks:
+  minimum: 1
+  maximum: 20
+  prefix-format: '&e[#{rank}] &r'
+  unranked-prefix: '&e[UNRANKED] &r'
+
+rank-perks:
+  enabled: true
+  default-hearts: 10
+  hearts-by-rank:
+    1: 30
+    2: 29
+    3: 28
+    4: 27
+    5: 26
+    6: 25
+    7: 24
+    8: 23
+    9: 22
+    10: 21
+    11: 20
+    12: 19
+    13: 18
+    14: 17
+    15: 16
+    16: 15
+    17: 14
+    18: 13
+    19: 12
+    20: 11
+
+# Lower priority number = higher position in TAB.
+tab:
+  staff-priority:
+    - permission: 'recxmc.staff.owner'
+      priority: 1
+    - permission: 'recxmc.staff.admin'
+      priority: 2
+    - permission: 'recxmc.staff.mod'
+      priority: 3
+
+messages:
+  prefix: '&8[&eRECXMC&8] &r'
+  no-permission: '&cYou do not have permission.'
+  usage: '&eUse: /rankedsmp reroll [all|player] | /rankedsmp rank [player] | /rankedsmp setrank <player> <number> | /rankedsmp removerank <player> | /rankedsmp reload'
+  already-rolling: '&cThat player is already rolling.'
+  not-enough-ranks: '&cNot enough free rank numbers. Increase ranks.maximum.'
+  player-not-found: '&cPlayer not found.'
+  started-all: '&aReroll started for {count} online players. Existing ranks will also be rerolled!'
+  rolled: '&a{player} received rank &e#{rank}&a!'
+  unranked: '&7{player} is UNRANKED.'
+  reloaded: '&aConfiguration reloaded.'

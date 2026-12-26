@@ -1,0 +1,18 @@
+name: RECXMCRankRoulette
+version: 1.0.0
+main: net.recxmc.rankroulette.RankRoulettePlugin
+api-version: '1.21'
+softdepend: [PlaceholderAPI, TAB]
+author: RECXMC
+commands:
+  rankedsmp:
+    description: RECXMC rank roulette management
+    usage: /rankedsmp reroll [all|player] | rank [player] | setrank <player> <number> | removerank <player> | reload
+    aliases: [rrank, rankroll]
+  extrainventory:
+    description: Open your rank extra inventory (ranks #1-#10 only)
+    usage: /extrainventory
+    aliases: [rankinv, rankbackpack]
+permissions:
+  recxmc.rankedsmp.admin:
+    default: op
